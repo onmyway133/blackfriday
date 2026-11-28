@@ -1,0 +1,14 @@
+{
+  "name": "Standflow",
+  "url": "https://apps.apple.com/us/app/standflow/id6756327932",
+  "description": "Standing desk timer for Mac, iPhone and iPad that reminds you to alternate between sitting, standing, perching and moving",
+  "category": "lifestyle",
+  "platforms": ["mac", "ios", "ipad"],
+  "deal": "Free until Dec 6, then $9.99 one-time. Download it free and keep it forever",
+  "pricing": "one-time",
+  "price": { "regular": 9.99, "sale": 0, "currency": "USD" },
+  "discount": 100,
+  "startDate": "2026-11-23",
+  "endDate": "2026-12-06",
+  "icon": "https://standflow.app/standflow-icon-512.png"
+}

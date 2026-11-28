@@ -1,0 +1,21 @@
+{
+  "name": "refer.is",
+  "url": "https://refer.is/pricing",
+  "description": "Link shortener with QR codes and click analytics",
+  "category": "productivity",
+  "platforms": [
+    "web"
+  ],
+  "deal": "30% off all plans with code BF2026, billed annually",
+  "code": "BF2026",
+  "pricing": "subscription",
+  "price": {
+    "regular": 168.0,
+    "sale": 117.6,
+    "currency": "USD"
+  },
+  "discount": 30,
+  "startDate": "2026-11-27",
+  "endDate": "2026-12-01",
+  "icon": "https://refer.is/images/icon-512.png"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Coffee",
+  "url": "https://coffeetext.app",
+  "description": "Markdown notes for Mac, iPhone and iPad, kept as plain .md files, with sums, currencies and time zones answered beside the line",
+  "category": "writing",
+  "platforms": ["mac", "ios", "ipad", "web"],
+  "deal": "30% off your first payment: first month, first year or the two-year licence",
+  "pricing": "subscription",
+  "price": { "regular": 35, "sale": 24.5, "currency": "USD" },
+  "discount": 30,
+  "startDate": "2026-11-24",
+  "endDate": "2026-12-08",
+  "icon": "https://coffeetext.app/img/icon.png"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Whizi",
+  "url": "https://whizi.io/pricing/",
+  "description": "One AI app with GPT, Claude, Gemini, Grok and 280+ other models, plus image and video generation and file chat",
+  "category": "ai",
+  "platforms": [
+    "web",
+    "ios",
+    "android"
+  ],
+  "deal": "30% off the first year of any yearly plan",
+  "pricing": "subscription",
+  "price": {
+    "regular": 131.99,
+    "sale": 92.39,
+    "currency": "USD"
+  },
+  "discount": 30,
+  "startDate": "2026-11-24",
+  "endDate": "2026-12-24",
+  "icon": "https://whizi.io/icon-512.png"
+}

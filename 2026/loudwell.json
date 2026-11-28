@@ -1,0 +1,15 @@
+{
+  "name": "Loudwell",
+  "url": "https://loudwell.app/black-friday/?s=bf-ig",
+  "description": "Mac app that plans a week of social posts from a small brand's own photos and posts only what you approve",
+  "category": "marketing",
+  "platforms": ["mac"],
+  "deal": "40% off the first year with code BF40",
+  "code": "BF40",
+  "pricing": "subscription",
+  "price": { "regular": 49.99, "sale": 29.99, "currency": "GBP" },
+  "discount": 40,
+  "startDate": "2026-11-27",
+  "endDate": "2026-12-01",
+  "icon": "https://loudwell.app/icon-512.png"
+}

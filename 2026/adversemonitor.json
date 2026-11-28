@@ -1,7 +1,7 @@
 {
   "name": "AdverseMonitor",
   "url": "https://adversemonitor.com/black-friday",
-  "description": "Alerts security teams when ransomware leak sites or Telegram posts name a monitored domain",
+  "description": "AdverseMonitor by TERAPRIME alerts security teams when ransomware leak sites or Telegram posts name a monitored domain",
   "category": "business",
   "platforms": [
     "web"

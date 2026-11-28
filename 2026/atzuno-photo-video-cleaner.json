@@ -1,0 +1,21 @@
+{
+  "name": "Atzuno: Photo & Video Cleaner",
+  "url": "https://www.atzuno.com/phone/",
+  "description": "Frees iPhone storage safely: duplicates, blurry photos, old screenshots and big videos, with the space each clean-up frees shown first",
+  "category": "media",
+  "platforms": [
+    "ios",
+    "ipad"
+  ],
+  "deal": "50% off the one-time unlock in the app, no code",
+  "pricing": "one-time",
+  "price": {
+    "regular": 15.99,
+    "sale": 7.99,
+    "currency": "EUR"
+  },
+  "discount": 50,
+  "startDate": "2026-11-25",
+  "endDate": "2026-12-06",
+  "icon": "https://www.atzuno.com/phone/press/icon-512.png"
+}

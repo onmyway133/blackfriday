@@ -1,0 +1,21 @@
+{
+  "name": "Atzuno Safe Data Cleaner",
+  "url": "https://www.atzuno.com/safe-data-cleaner/",
+  "description": "Mac cleaner that shows what is safe to delete, rating every item Safe, Review, Backup recommended or Protected",
+  "category": "utilities",
+  "platforms": [
+    "mac"
+  ],
+  "deal": "50% off the one-time licence with code BF50, applied by the Buy button",
+  "code": "BF50",
+  "pricing": "one-time",
+  "price": {
+    "regular": 24.99,
+    "sale": 12.49,
+    "currency": "USD"
+  },
+  "discount": 50,
+  "startDate": "2026-11-25",
+  "endDate": "2026-12-06",
+  "icon": "https://www.atzuno.com/press/icon-512.png"
+}

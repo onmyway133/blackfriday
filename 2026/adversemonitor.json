@@ -1,0 +1,12 @@
+{
+  "name": "AdverseMonitor",
+  "url": "https://adversemonitor.com/black-friday",
+  "description": "Alerts security teams when ransomware leak sites or Telegram posts name a monitored domain",
+  "category": "business",
+  "platforms": [
+    "web"
+  ],
+  "deal": "40–60% off the first year for new annual subscribers, applied automatically",
+  "pricing": "subscription",
+  "endDate": "2027-01-01"
+}

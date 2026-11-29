@@ -1,0 +1,14 @@
+{
+  "name": "Sound Orbit",
+  "url": "https://apps.apple.com/app/apple-store/id6762226347?pt=2206124&ct=indiegoodies_bf26&mt=8",
+  "description": "Binaural beats and soundscape mixer for iPhone and Android with 52 presets, noise layers and a cymatic visual for each tone",
+  "category": "lifestyle",
+  "platforms": ["ios", "android"],
+  "deal": "Premium Annual $29.99, was $44.99, through Dec 31. Also on Google Play",
+  "pricing": "subscription",
+  "price": { "regular": 44.99, "sale": 29.99, "currency": "USD" },
+  "discount": 33,
+  "startDate": "2026-11-27",
+  "endDate": "2026-12-31",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/d5/cd/dbd5cd3f-98bf-80b9-78a9-4ff3d17f11f4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+}

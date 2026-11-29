@@ -4,7 +4,7 @@
   "description": "Western astrology from your exact birth chart (NASA JPL DE442): compatibility, horary, astrocartography and an AI astrologer",
   "category": "lifestyle",
   "platforms": ["ios", "android"],
-  "deal": "33% off the first year of Premium yearly on iPhone, no code",
+  "deal": "33% off the first year of Premium yearly on iPhone and Android, no code",
   "pricing": "subscription",
   "price": { "regular": 89.99, "sale": 59.99, "currency": "USD" },
   "discount": 33,

@@ -1,0 +1,14 @@
+{
+  "name": "Align",
+  "url": "https://alignbynetlco.com/?utm_source=indiegoodies&utm_medium=deal-list&utm_campaign=cyber-week-2026",
+  "description": "Measure and tune any sound system with a mic and a laptop: RTA, SPL meter, delay finder, crossover and EQ",
+  "category": "media",
+  "platforms": ["web"],
+  "deal": "10% off Align Pro, one payment, no subscription, no code needed",
+  "pricing": "one-time",
+  "price": { "regular": 199, "sale": 179, "currency": "USD" },
+  "discount": 10,
+  "startDate": "2026-11-29",
+  "endDate": "2026-12-06",
+  "icon": "https://alignbynetlco.com/icon.png"
+}

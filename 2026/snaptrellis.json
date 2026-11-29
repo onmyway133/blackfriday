@@ -1,0 +1,14 @@
+{
+  "name": "SnapTrellis",
+  "url": "https://apps.apple.com/us/app/snaptrellis-merge-screenshots/id6805266709",
+  "description": "Turns several Mac screenshots into one clear image with numbered steps, labels and arrows, ready to copy or share",
+  "category": "utilities",
+  "platforms": ["mac"],
+  "deal": "50% off the one-time unlock, no code needed",
+  "pricing": "one-time",
+  "price": { "regular": 19.99, "sale": 9.99, "currency": "USD" },
+  "discount": 50,
+  "startDate": "2026-11-27",
+  "endDate": "2026-12-01",
+  "icon": "https://snaptrellis.com/assets/snaptrellis-icon.png"
+}

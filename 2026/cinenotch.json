@@ -1,0 +1,19 @@
+{
+  "name": "CineNotch",
+  "url": "https://cinenotch.cam/?ref=indiegoodies-bf",
+  "description": "Docks Picture in Picture into your MacBook’s notch so the video isn’t over your work",
+  "category": "utilities",
+  "platforms": ["mac"],
+  "deal": "30% off one-time license, $14.99 to $10.49, code BLACKFRIDAY30",
+  "code": "BLACKFRIDAY30",
+  "pricing": "one-time",
+  "price": {
+    "regular": 14.99,
+    "sale": 10.49,
+    "currency": "USD"
+  },
+  "discount": 30,
+  "startDate": "2026-11-29",
+  "endDate": "2026-11-30",
+  "icon": "https://cinenotch.cam/assets/icon-256.png"
+}

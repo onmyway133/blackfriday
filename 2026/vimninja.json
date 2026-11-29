@@ -1,0 +1,20 @@
+{
+  "name": "VimNinja",
+  "url": "https://www.vimninja.com/upgrade?utm_source=indiegoodies&utm_medium=deal-list&utm_campaign=black-friday-2026",
+  "description": "Learn Vim by doing it: short hands-on lessons in a real Vim editor in your browser, the first 13 chapters free",
+  "category": "education",
+  "platforms": [
+    "web"
+  ],
+  "deal": "61% off lifetime Pro ($49 → $19), one payment, applied automatically",
+  "pricing": "lifetime",
+  "price": {
+    "regular": 49,
+    "sale": 19,
+    "currency": "USD"
+  },
+  "discount": 61,
+  "startDate": "2026-11-25",
+  "endDate": "2026-11-30",
+  "icon": "https://www.vimninja.com/favicon.svg"
+}

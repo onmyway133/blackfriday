@@ -1,0 +1,14 @@
+{
+  "name": "ProWebLook",
+  "url": "https://proweblook.com/pricing",
+  "description": "Verification & data API suite (WhatsApp, Phone, Email, Caller ID, 62-DNSBL Blacklist, Edge GeoIP, Social Scrapers) with 19-tool Remote MCP Server",
+  "category": "developer-tools",
+  "platforms": ["web"],
+  "deal": "30% off never-expiring API credits & plans with code BFCM2026",
+  "code": "BFCM2026",
+  "pricing": "one-time",
+  "price": { "regular": 9.99, "sale": 6.99, "currency": "USD" },
+  "discount": 30,
+  "startDate": "2026-11-29",
+  "endDate": "2026-12-16"
+}

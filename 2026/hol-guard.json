@@ -1,0 +1,11 @@
+{
+  "name": "HOL Guard",
+  "url": "https://hol.org/guard",
+  "description": "Firewall for any AI agent that checks agent tool calls before they run and blocks risky actions",
+  "category": "ai",
+  "platforms": ["web"],
+  "deal": "30% off with code PROTECT-YOUR-AGENT",
+  "code": "PROTECT-YOUR-AGENT",
+  "pricing": "subscription",
+  "discount": 30
+}

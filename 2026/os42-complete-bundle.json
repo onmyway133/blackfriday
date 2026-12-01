@@ -1,0 +1,13 @@
+{
+  "name": "OS42 Complete Bundle",
+  "url": "https://os42.gumroad.com/l/os42-complete-bundle",
+  "description": "The complete OS42 prompt-system library for solo operators: 108 ready-to-paste prompt operators across 9 packs, for ChatGPT, Claude and Gemini",
+  "category": "ai",
+  "platforms": ["web"],
+  "deal": "50% off, $99.50 (regular $199), no code needed",
+  "pricing": "one-time",
+  "price": { "regular": 199, "sale": 99.5, "currency": "USD" },
+  "discount": 50,
+  "startDate": "2026-11-20",
+  "endDate": "2026-12-02"
+}

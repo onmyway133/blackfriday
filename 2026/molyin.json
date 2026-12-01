@@ -1,0 +1,20 @@
+{
+  "name": "Molyin",
+  "url": "https://molyin.com/black-friday?utm_source=github_bfcm",
+  "description": "All-in-one AI studio for video (Seedance 2.5, Kling 4.0, Veo 3.1), images (GPT Image 2.6, Seedream 5.5), and music (Suno 6) under one credit pool.",
+  "category": "ai",
+  "platforms": [
+    "web"
+  ],
+  "deal": "Up to 60% off annual plans & 20% off never-expire credit packs (auto-applied)",
+  "pricing": "subscription",
+  "price": {
+    "regular": 119.88,
+    "sale": 95.90,
+    "currency": "USD"
+  },
+  "discount": 20,
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-08",
+  "icon": "https://molyin.com/logo-512.png"
+}

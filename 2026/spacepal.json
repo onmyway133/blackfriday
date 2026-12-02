@@ -1,13 +1,13 @@
 {
   "name": "Spacepal",
-  "url": "https://getspacepal.com/black-friday/",
+  "url": "https://getspacepal.com/pricing/",
   "description": "Menu bar app that names your Mac desktops (Spaces), previews them all and switches without the slide animation",
   "category": "utilities",
   "platforms": [
     "mac"
   ],
-  "deal": "20% off Pro with code BLACKFRIDAY (applied automatically)",
-  "code": "BLACKFRIDAY",
+  "deal": "Cyber Week: 20% off Pro with code CYBERWEEK (applied automatically)",
+  "code": "CYBERWEEK",
   "pricing": "one-time",
   "price": {
     "regular": 9.99,
@@ -15,7 +15,7 @@
     "currency": "USD"
   },
   "discount": 20,
-  "startDate": "2026-11-27",
-  "endDate": "2026-12-01",
+  "startDate": "2026-12-03",
+  "endDate": "2026-12-09",
   "icon": "https://getspacepal.com/icon-512.png"
 }

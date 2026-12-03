@@ -1,0 +1,14 @@
+{
+  "name": "Mopup",
+  "url": "https://mopup.online/?ref=indiegoodies",
+  "description": "Mac cleaner that knows developer leftovers: build caches, old node_modules, merged git worktrees and Docker data. Also caches, duplicates and old apps",
+  "category": "developer-tools",
+  "platforms": ["mac"],
+  "deal": "50% off lifetime, applied at checkout",
+  "pricing": "lifetime",
+  "price": { "regular": 19.99, "sale": 9.99, "currency": "USD" },
+  "discount": 50,
+  "startDate": "2026-11-24",
+  "endDate": "2026-12-31",
+  "icon": "https://mopup.online/img/icon-512.png"
+}

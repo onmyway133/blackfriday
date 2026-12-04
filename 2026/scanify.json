@@ -3,13 +3,19 @@
   "url": "https://scanify.to/pricing",
   "description": "Check a link, file, QR code or IP before you open it: 95+ antivirus engines, domain age, redirects and a sandbox screenshot",
   "category": "utilities",
-  "platforms": ["web"],
-  "deal": "50% off Lifetime Pro with code BLACKFRIDAY",
-  "code": "BLACKFRIDAY",
+  "platforms": [
+    "web"
+  ],
+  "deal": "Christmas: 30% off monthly Pro, $6.99/month for 3 months, then $10/month (CHRISTMASPRO); 50% off Lifetime Pro, $59 to $29.50 (CHRISTMAS); 50% off the 7-day pass, $5 to $2.50 (CHRISTMASPASS). Ends January 9, 2027 (UTC).",
+  "code": "CHRISTMAS",
   "pricing": "lifetime",
-  "price": { "regular": 29, "sale": 14.5, "currency": "USD" },
+  "price": {
+    "regular": 59,
+    "sale": 29.5,
+    "currency": "USD"
+  },
   "discount": 50,
-  "startDate": "2026-11-10",
-  "endDate": "2026-12-09",
+  "startDate": "2026-12-04",
+  "endDate": "2027-01-09",
   "icon": "https://scanify.to/favicon.png"
 }

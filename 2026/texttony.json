@@ -1,0 +1,14 @@
+{
+  "name": "TextTony",
+  "url": "https://texttony.app/buy?coupon=BF2026",
+  "description": "Rewrite selected text in any app with custom AI actions, diff review, refinement and translation",
+  "category": "ai",
+  "platforms": ["mac", "windows"],
+  "deal": "50% off all one-time licences with code BF2026",
+  "code": "BF2026",
+  "pricing": "one-time",
+  "price": { "regular": 10, "sale": 5, "currency": "USD" },
+  "discount": 50,
+  "startDate": "2026-12-06",
+  "endDate": "2026-12-10"
+}

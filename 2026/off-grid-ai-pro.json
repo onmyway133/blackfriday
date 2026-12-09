@@ -10,14 +10,14 @@
     "windows",
     "linux"
   ],
-  "deal": "62% off lifetime: $119 → $44.99, auto-applied",
+  "deal": "71% off lifetime: $119 → $34.99, auto-applied",
   "pricing": "lifetime",
   "price": {
     "regular": 119,
-    "sale": 44.99,
+    "sale": 34.99,
     "currency": "USD"
   },
-  "discount": 62,
+  "discount": 71,
   "startDate": "2026-11-27",
   "endDate": "2027-01-02",
   "icon": "https://getoffgridai.co/assets/apple-touch-icon.png"

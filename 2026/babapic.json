@@ -1,0 +1,15 @@
+{
+  "name": "BabaPic",
+  "url": "https://www.babapic.cc",
+  "description": "Batch-compress images on Mac — drop, done, in one place",
+  "category": "media",
+  "platforms": ["mac"],
+  "deal": "Christmas sale: 50% off Pro with code BABAPIC2026",
+  "code": "BABAPIC2026",
+  "pricing": "one-time",
+  "price": { "regular": 19, "sale": 9.5, "currency": "USD" },
+  "discount": 50,
+  "startDate": "2026-12-13",
+  "endDate": "2026-12-31",
+  "icon": "https://www.babapic.cc/assets/logo.png"
+}

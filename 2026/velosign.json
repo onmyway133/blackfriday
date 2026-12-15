@@ -1,0 +1,21 @@
+{
+  "name": "VeloSign: Fill & Sign PDF",
+  "url": "https://velosign.pages.dev/",
+  "description": "Private on-device PDF signer, smart form filler, document scanner, and Wi-Fi transfer for iOS",
+  "category": "productivity",
+  "platforms": [
+    "ios",
+    "ipad"
+  ],
+  "deal": "100% off Lifetime Pro IAP ($49.99 -> $0.00, no code needed)",
+  "pricing": "lifetime",
+  "price": {
+    "regular": 49.99,
+    "sale": 0,
+    "currency": "USD"
+  },
+  "discount": 100,
+  "startDate": "2026-12-14",
+  "endDate": "2026-12-17",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/26/4c/fc264c8c-bcc8-c07e-acf1-6bfc2c186cd1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+}

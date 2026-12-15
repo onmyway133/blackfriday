@@ -1,0 +1,21 @@
+{
+  "name": "CueLens: Floating Teleprompter",
+  "url": "https://cuelens.pages.dev/",
+  "description": "Floating PiP teleprompter over TikTok, Reels, YouTube & Zoom with voice-follow and 4K captions",
+  "category": "media",
+  "platforms": [
+    "ios",
+    "ipad"
+  ],
+  "deal": "100% off Lifetime Pro IAP ($69.99 -> $0.00, no code needed)",
+  "pricing": "lifetime",
+  "price": {
+    "regular": 69.99,
+    "sale": 0,
+    "currency": "USD"
+  },
+  "discount": 100,
+  "startDate": "2026-12-14",
+  "endDate": "2026-12-17",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/99/a8/a799a84d-5c61-e568-987c-8db67e9b960f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+}

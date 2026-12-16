@@ -1,0 +1,14 @@
+{
+  "name": "LaiLens",
+  "url": "https://apps.apple.com/us/app/id6791878094",
+  "icon": "https://enchanted-rabbit-307.convex.cloud/api/storage/2d624ee3-1464-4b5c-9d90-bc308bbb6cb4",
+  "description": "Front and back dual camera for iPhone that records both cameras at once for multicam video.",
+  "category": "media",
+  "platforms": ["ios"],
+  "pricing": "lifetime",
+  "price": {"regular": 59.99, "sale": 2.99, "currency": "USD"},
+  "deal": "95% off Lifetime ($59.99 to $2.99), code LAILENSPRO via Redeem Code in the app",
+  "discount": 95,
+  "code": "LAILENSPRO",
+  "endDate": "2026-12-31"
+}
